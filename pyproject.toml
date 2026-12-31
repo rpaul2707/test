@@ -1,0 +1,11 @@
+[project]
+name = "llmops-helpdesk-demo"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = ["langgraph", "langgraph-checkpoint-sqlite", "openai", "PyYAML"]
+
+[tool.setuptools]
+packages = ["agent"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

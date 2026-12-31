@@ -1,0 +1,5 @@
+{
+  "dependencies": ["."],
+  "graphs": { "helpdesk": "./agent/graph.py:graph" },
+  "env": {}
+}

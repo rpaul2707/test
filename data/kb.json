@@ -1,0 +1,8 @@
+[
+ {"id":"fees-01","title":"Semester fee deadline","keywords":["fee","fees","deadline","pay","payment","late"],"text":"Semester fees are due by 15 January. A late fee of Rs 500 applies from 16 January."},
+ {"id":"library-01","title":"Library weekday hours","keywords":["library","open","hours","timing","close"],"text":"The library is open from 8 AM to 10 PM, Monday to Friday."},
+ {"id":"library-02","title":"Library weekend hours","keywords":["library","weekend","weekends","saturday","sunday"],"text":"On weekends the library is open from 10 AM to 6 PM."},
+ {"id":"exam-01","title":"Re-evaluation","keywords":["reevaluation","revaluation","recheck","exam","apply"],"text":"Apply for re-evaluation within 10 days of results through the exam portal. The charge is Rs 300 per paper."},
+ {"id":"hostel-01","title":"Hostel curfew","keywords":["hostel","curfew","gate","night"],"text":"The hostel gate closes at 10:30 PM. Late entry needs the warden's written approval."},
+ {"id":"id-01","title":"Lost ID card","keywords":["id","card","lost","replacement","duplicate"],"text":"Report a lost ID card at the admin office. A replacement costs Rs 200 and takes 3 working days."}
+]

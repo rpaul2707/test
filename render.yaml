@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: llmops-helpdesk-demo
+    runtime: docker
+    plan: free
+    autoDeployTrigger: checksPass   # Render waits for the GitHub Actions checks
+    envVars:
+      - key: LLM_API_KEY
+        sync: false                 # Render asks for the value; it never goes in git
