@@ -1,4 +1,4 @@
 # Which prompt versions are live. Changing this file IS a release.
 stable: v1
-candidate: null         # e.g. v3
-candidate_percent: 0    # share of conversations that get the candidate, 0-100
+candidate: v2       # e.g. v3
+candidate_percent: 10   # share of conversations that get the candidate, 0-100
